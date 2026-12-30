@@ -6,7 +6,7 @@
 
 - **Author**: Pedr Browne
 - **License**: MIT
-- **Node**: v22.14.0 (see `.nvmrc`)
+- **Node**: v26.15.1 (see `.nvmrc`)
 - **Package manager**: pnpm (v10.5.1)
 - **Single runtime dependency**: `fast-memoize`
 
