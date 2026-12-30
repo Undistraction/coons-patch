@@ -2,6 +2,8 @@
   // $schema provides code completion hints to IDEs.
   "$schema": "https://github.com/IBM/audit-ci/raw/main/docs/schema.json",
   "moderate": true,
+  // Only audit what ships to users.
+  "skip-dev": true,
   // Add advisories to the allowlist to ignore them.
   "allowlist": [
     // e.g  "GHSA-g3ch-rx76-35fx"
