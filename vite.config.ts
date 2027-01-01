@@ -55,7 +55,9 @@ export default defineConfig(() => {
     plugins: [
       // Generate a single types file for all our types
       dts({
-        rollupTypes: true,
+        bundleTypes: true,
+        // Only publish types from the library itself, not its tests
+        include: [`src`],
       }),
     ],
   }
