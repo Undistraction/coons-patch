@@ -1,3 +1,9 @@
+## [4.1.1](https://github.com/Undistraction/coons-patch/compare/v4.1.0...v4.1.1) (2027-01-01)
+
+### Bug Fixes
+
+* Publish self-contained types and update the build tools ([#115](https://github.com/Undistraction/coons-patch/issues/115)) ([05e45b4](https://github.com/Undistraction/coons-patch/commit/05e45b4a23a849d9a847e880e843e95b82616b42))
+
 ## 4.1.0 (2026-02-21)
 
 * chore(release): 4.0.1 [skip ci] ([f9b8142](https://github.com/Undistraction/coons-patch/commit/f9b8142))
