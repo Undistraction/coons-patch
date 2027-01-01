@@ -3,6 +3,6 @@
 // -----------------------------------------------------------------------------
 
 export default {
-  '*.{js, ts, json, html}': [`prettier  --write`],
-  '*.{js, ts}': [`eslint`],
+  '*.{js,ts}': [`prettier --write`, `eslint`],
+  '*.{json,html}': [`prettier --write`],
 }
