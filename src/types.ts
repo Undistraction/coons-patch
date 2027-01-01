@@ -97,6 +97,5 @@ export interface CornerPoints {
 
 export type InterpolationParametersRequired = Required<InterpolationParameters>
 
-
 /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
 export type ObjectWithStringKeys = Record<string, any>
